@@ -1,0 +1,38 @@
+body {
+  background-color: black;
+  color: white;
+  font-family: monospace;
+  height: 100vh;
+  margin: 0;
+  padding: 1rem;
+}
+
+#nav ul {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  font-size: 1.3rem;
+  text-transform: lowercase;
+}
+
+#nav a {
+  color: white;
+  text-decoration: none;
+  border: 1px solid teal;
+  padding: 1rem;
+  background-color: teal;
+  font-weight: bold;
+  display: inline-block;
+}
+
+#nav a:hover {
+  text-decoration: underline;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 3rem;
+}
